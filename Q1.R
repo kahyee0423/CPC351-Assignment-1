@@ -78,7 +78,7 @@ print(only_521)
 
 # g. List of the students who do not register for CDS512 nor CDS521.
 in_512_or_521 <- union(cds512, cds521)
-not_512_521 <- setdiff(all_students, in_512_or_521)
+not_512_521 <- setdiff(distinct_students, in_512_or_521)
 cat("Students who did not register for CDS512 nor CDS521:\n")
 print(not_512_521)    
 
