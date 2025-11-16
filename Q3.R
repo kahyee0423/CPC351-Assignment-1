@@ -39,13 +39,13 @@ closure_prob <- runif(n * n)
 road_closure[closure_prob > 0.9] <- 9999
 
 # Print conditions in all roads
-cat("\n🚗 Traffic Condition Factors (1.0 = smooth, 1.5 = heavy):\n")
+cat("\n Traffic Condition Factors (1.0 = smooth, 1.5 = heavy):\n")
 print(round(traffic_factor, 2))
 
-cat("\n🌦️  Weather Condition Factors (1.0 = clear, 1.3 = bad weather):\n")
+cat("\n Weather Condition Factors (1.0 = clear, 1.3 = bad weather):\n")
 print(round(weather_factor, 2))
 
-cat("\n🚧 Road Closures (9999 = blocked, 0 = open):\n")
+cat("\n Road Closures (9999 = blocked, 0 = open):\n")
 print(road_closure)
 
 # Compute travel cost (while considering traffic factor, weather condition and road closures)
@@ -99,7 +99,7 @@ for (k in 1:nrow(edges)) {
   if (nrow(selected) == n) break
 }
 
-cat("\n✅ Edges selected (with conditions):\n")
+cat("\nEdges selected (with conditions):\n")
 print(selected)
 
 # Build adjacency list and find cycle
