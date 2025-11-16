@@ -12,12 +12,14 @@
 #    g. List of the students who do not register for CDS512 nor CDS521.
 #    h. Identify the student(s) who register for three courses.
 
-ccs592 <- read.table("Q1/Q1_CCS592.txt", header = FALSE, stringsAsFactors = FALSE)[,1]
-cds501 <- read.table("Q1/Q1_CDS501.txt", header = FALSE, stringsAsFactors = FALSE)[,1]
-cds506 <- read.table("Q1/Q1_CDS506.txt", header = FALSE, stringsAsFactors = FALSE)[,1]
-cds512 <- read.table("Q1/Q1_CDS512.txt", header = FALSE, stringsAsFactors = FALSE)[,1]
-cds521 <- read.table("Q1/Q1_CDS521.txt", header = FALSE, stringsAsFactors = FALSE)[,1]
-cds523 <- read.table("Q1/Q1_CDS523.txt", header = FALSE, stringsAsFactors = FALSE)[,1]
+setwd("C:/Users/hp/Downloads/Q1")
+
+ccs592 <- read.table("Q1_CCS592.txt", header = FALSE, stringsAsFactors = FALSE)[,1]
+cds501 <- read.table("Q1_CDS501.txt", header = FALSE, stringsAsFactors = FALSE)[,1]
+cds506 <- read.table("Q1_CDS506.txt", header = FALSE, stringsAsFactors = FALSE)[,1]
+cds512 <- read.table("Q1_CDS512.txt", header = FALSE, stringsAsFactors = FALSE)[,1]
+cds521 <- read.table("Q1_CDS521.txt", header = FALSE, stringsAsFactors = FALSE)[,1]
+cds523 <- read.table("Q1_CDS523.txt", header = FALSE, stringsAsFactors = FALSE)[,1]
 
 courses <- list(
   CCS592 = ccs592,
