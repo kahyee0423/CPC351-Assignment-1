@@ -2,7 +2,7 @@ library(ggplot2)
 library(gridExtra)
 
 # 10 queens solution vector
-solution <- c(10, 6, 4, 7, 3, 5, 2, 1, 9)
+solution <- c(10, 6, 4, 7, 3, 5, 2, 1, 9, 8)
 # Column of chessboard
 columns <- c(1,2,3,4,5,6,7,8,9,10)
 # Vector to store attack queen(s)
@@ -178,6 +178,7 @@ if(length(solution) != 10){ # Check if solution contains 10 queens exactly
   # To display 2 heatmaps (chessboard) side by side 
   grid.arrange(plot1, plot2, ncol = 2)
 }
+
 
 
 
