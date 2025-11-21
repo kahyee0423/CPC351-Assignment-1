@@ -178,8 +178,3 @@ if(length(solution) != 10){ # Check if solution contains 10 queens exactly
   # To display 2 heatmaps (chessboard) side by side 
   grid.arrange(plot1, plot2, ncol = 2)
 }
-
-
-
-
-
