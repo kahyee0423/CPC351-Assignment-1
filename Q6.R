@@ -77,5 +77,5 @@ sudoku <- function(board){
   }
 }
 
-sudoku(borad1)
+sudoku(board1)
 sudoku(board2)
